@@ -1,35 +1,33 @@
-# COMP3123 - Assignment 1
+# COMP3123 - Assignment 2 (ReactJS Frontend)
 ## Student: Anudhin Thomas (101516423)
 
-This project is a backend API built using Node.js, Express, and MongoDB.
+This is the ReactJS frontend for the Employee Manager application.
 
 ## Features
-- User signup & login (JWT authentication)
-- Employee CRUD operations
-- Employee search
-- Profile picture upload using multer
+- User Login & Signup (with API integration)
+- JWT token stored in localStorage
+- Employee CRUD (Add, View, Update, Delete)
+- Employee Search (by department or position)
+- Profile Picture Upload (Multer backend)
+- Responsive UI using Bootstrap
+
+## Technologies
+ReactJS, Axios, React Router, Bootstrap
+
+## API Base URL
+Set inside /src/services/api.js  
+Example:
+http://localhost:3000/api/v1
 
 ## How to Run
 1. Install dependencies:
    npm install
 
-2. Create .env file:
-   PORT=3000
-   MONGODB_URI=your_mongodb_url
-   JWT_SECRET=your_secret
-   JWT_EXPIRES_IN=1d
-
-3. Start server:
+2. Start development server:
    npm start
 
-## API Base URL
-http://localhost:3000/api/v1
-
-## Folders
-- src/controllers
-- src/routes
-- src/models
-- src/uploads (for images)
-
-## Tools Used
-Node.js, Express, MongoDB, Mongoose, Multer, JWT
+## Project Structure
+- src/components
+- src/pages
+- src/services
+- src/assets
